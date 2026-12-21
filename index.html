@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mein Garten</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>🌳 Mein Garten</h1>
+    <div class="box">
+        <h2>Garteninformationen</h2>
+        <p id="gartenInfo"></p>
+    </div>
+    <div class="box">
+        <h2>🌱 Pflanzen</h2>
+        <ul id="pflanzenListe"></ul>
+        <h3>Neue Pflanze hinzufügen</h3>
+        <input type="text" id="art" placeholder="Pflanzenart" aria-label="Pflanzenart">
+        <input type="number" id="wasser" min="0.1" step="any" placeholder="Wasserbedarf" aria-label="Wasserbedarf">
+        <input type="date" id="datum" aria-label="Pflanzdatum">
+        <button id="hinzufuegen">Hinzufügen</button>
+    </div>
+    <div class="box">
+        <h2>💧 Bewässerungsanlage</h2>
+        <p id="anlageStatus"></p>
+        <button id="starten">Starten</button>
+        <button id="stoppen">Stoppen</button>
+    </div>
+    <script type="module" src="./dist/Main.js"></script>
+</body>
+</html>

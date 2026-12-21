@@ -1,0 +1,15 @@
+Garten MVC mit TypeScript
+
+1. ZIP entpacken.
+2. Den Ordner GartenMVC in Visual Studio Code öffnen.
+3. Terminal öffnen und npm install --save-dev typescript eingeben.
+4. Danach npx tsc eingeben.
+5. index.html mit Live Server öffnen.
+
+Nach Änderungen an TypeScript-Dateien erneut npx tsc ausführen.
+Model = Garten, Pflanze, Bewaesserungsanlage
+View = GartenView und HTML
+Controller = GartenController
+Main.ts = Startpunkt
+
+Hinweis: Pflanzen werden nicht dauerhaft gespeichert.
